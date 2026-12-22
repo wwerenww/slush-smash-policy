@@ -24,7 +24,7 @@
       <section class="meta">
         <article class="meta-item">
           <span class="meta-label">Last Updated</span>
-          <span class="meta-value">September 24, 2026</span>
+          <span class="meta-value">December 23, 2026</span>
         </article>
         <article class="meta-item">
           <span class="meta-label">Developer</span>
@@ -56,7 +56,7 @@
           <h2>2. Data stored on your device</h2>
           <p>
             To provide the game, the app stores a small amount of gameplay data
-            locally on your device only:
+            on your device. This includes the following items.
           </p>
           <ul>
             <li>Your best score</li>
@@ -67,9 +67,10 @@
             <li>Your Dragon Fruit booster balance and the IDs of fulfilled purchases, kept in the device Keychain</li>
           </ul>
           <p>
-            This data is not sent to us. Deleting the app removes most of it;
-            the booster balance may remain in the device Keychain so purchased
-            items are not lost.
+            Some gameplay events, such as scores and completed purchases, are
+            also recorded by Firebase as described in section 5. Deleting the
+            app removes local saves. The booster balance and fulfilled purchase
+            IDs may remain in the device Keychain.
           </p>
         </article>
 
@@ -87,43 +88,32 @@
         </article>
 
         <article class="card">
-          <h2>4. Advertising</h2>
-          <p>Slush Smash shows ads from Google AdMob in two places:</p>
-          <ul>
-            <li>
-              <strong>Rewarded ads.</strong> When a game ends, you can choose
-              to watch an ad to continue that game once. Watching is always
-              optional.
-            </li>
-            <li>
-              <strong>Ads between games.</strong> After you finish a game and
-              start the next one, an ad may appear. Your first games are
-              ad-free, ads are spaced several games apart, and an ad is never
-              shown during play.
-            </li>
-          </ul>
+          <h2>4. Advertising and consent</h2>
           <p>
-            To serve ads, Google may process your device’s advertising
-            identifier and technical information such as device type,
-            operating system, general location derived from your IP address,
-            and how you interact with an ad.
+            When a game ends you can choose to watch a Google AdMob rewarded
+            ad to continue once. A separate full-screen ad may appear between
+            games when you start a new one. The first games are exempt from
+            these between-game ads, which are spaced several games apart.
           </p>
-          <ul>
-            <li>
-              If you are in the European Economic Area, the United Kingdom or
-              Switzerland, Google’s consent screen appears first, and no ad is
-              requested until you have made your choice. You can change it at
-              any time from Settings → Privacy Choices in the game.
-            </li>
-            <li>
-              The game asks for Apple’s App Tracking Transparency permission
-              before ads start. If you decline, ads are still shown but are
-              not personalised using your advertising identifier.
-            </li>
-          </ul>
           <p>
-            Google’s privacy policy applies to the data it processes:
-            <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.
+            Google and its advertising partners may process IP addresses,
+            approximate location, app and device identifiers, device type,
+            consent choices, ad interactions and diagnostics. They use this
+            data to deliver and measure ads, personalise them where permitted,
+            manage preferences and prevent fraud.
+            <a href="https://policies.google.com/technologies/partner-sites">How Google uses data</a>
+          </p>
+          <p>
+            Google’s User Messaging Platform checks your consent status and
+            presents a form when required. The game requests ads only when
+            the platform allows it. Where available, go to Settings → Privacy
+            Choices to review or change your preferences for future requests.
+            These choices concern ads. Section 5 describes Firebase separately.
+          </p>
+          <p>
+            iOS may separately ask for tracking permission. If you decline,
+            the app cannot access your advertising identifier (IDFA).
+            You can still see ads.
           </p>
         </article>
 
@@ -163,7 +153,7 @@
           <ul>
             <li>Settings → Privacy Choices in the game changes your ad consent, where consent law applies.</li>
             <li>iOS Settings → Privacy &amp; Security → Tracking turns tracking permission on or off for the game.</li>
-            <li>Deleting the game removes the data stored on your device, except the Keychain booster balance described in section 2.</li>
+            <li>Deleting the game removes the data stored on your device, except the Keychain records described in section 2.</li>
           </ul>
         </article>
 
